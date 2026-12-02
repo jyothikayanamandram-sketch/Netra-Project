@@ -45,7 +45,7 @@
 
                <article class="kpi-card">
                  <span>AVERAGE BATTERY</span>
-                 <h2 id="battery-count">85%</h2>
+                 <h2 id="battery-count">95%</h2>
                  <p>fleet battery level</p>
           </article>
 
@@ -95,8 +95,70 @@
             </div>
             <p class="table-note">Select a Rover row to view its sensor ratings telementry history</p>
           </section>
-          </main>
-          <script src="script.js"></script>
-        </body>
-
+          <section class="dashboard-grid">
+            <article class="panel" id="telementary">
+              <div class="panel-title">
+                <div>
+                  <h2>Rover Telementary</h2>
+                  <p>Live Sensor Readings</p>
+                </div>
+             <span class="live-tag">🟣LIVE</span>
+              </div>
+              <div class="metric-heading">
+                <h3>Selected Rover</h3>
+               <span id="selected-rover-lable">R-01</span>
+               </div>
+               <div>
+                <div class="sensor-grid">
+                  <div class="sensor-card">
+                    <span>Battery</span>
+                    <strong id="battery-value">92%</strong>
+                  </div>
+                  <div class="sensor-card">
+                    <span>Temperature</span>
+                    <strong id="temperature-value">32°C</strong>
+                  </div>
+                  <div class="sensor-card">
+                    <span>Sonar Distance</span>
+                    <strong id="sonar-value">120cm</strong>
+                  </div>
+                  <div class="sensor-card">
+                    <span>Speed</span>
+                    <strong id="speed-value">1.2m/s</strong>
+                  </div>
+                </div>
+                <div class="metric-heading">
+                  <h3>Telementary History</h3>
+               <select id="metric-select">
+                <option value="battery">Battery</option>
+                <option value="temperature">Temperature</option>
+                <option value="sonar">Sonar Distance</option>
+                <option value="speed">Speed</option>
+              </select>
+                </div>
+                <canvas id="telementary-chart"></canvas>
+                <div class="metric-note">
+                  sensor values are simulated and update automatically
+                   </div>
+              </article>
+              <article class="panel" id="zones">
+                <div class="panel-title">
+                  <div>
+                    <h2>Campus Zones</h2>
+                    <p>Rover operating locations</p>
+                  </div>
+                   </div>
+                   <div class="zone-grid">
+                    <div class="zone-card">Library</div>
+                     <div class="zone-card">Admin Block</div>
+                     <div class="zone-card">R&D Block</div>
+                     <div class="zone-card">Hostel Gate</div>
+                     <div class="zone-card">Food Court</div>
+                     <div class="zone-card">Sports Arena</div>
+                   </div>
+              </article>
+           </section>
+            </main>
+            <script src="script.js"></script>
+          </body>
 </html>
